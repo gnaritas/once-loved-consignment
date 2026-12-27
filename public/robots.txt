@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://once-loved-consignment-demo.up.railway.app/sitemap.xml

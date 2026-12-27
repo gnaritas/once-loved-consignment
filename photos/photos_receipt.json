@@ -1,0 +1,38 @@
+{
+ "slug": "once-loved-consignment",
+ "biz": "Once Loved Consignment Store",
+ "detail_name": "Once Loved Consignment",
+ "matched_name": "Once Loved Consignment",
+ "matched_addr": "14 S Broadway, Wells, MN 56097",
+ "fid": "0x87f6ab000c0c8b13:0x248730c925296f6b",
+ "source": "google-maps-listing+press",
+ "harvested": "2026-12-27T03:42:36-0800",
+ "notes": "GBP listing photos 1-2 = shop's own storefront (banner reads Once Loved Consignment Store by Amanda Sorensen 507-383-9856; cross-verified vs card + press). press-interior.jpg = Faribault County Register opening article 2026-12-27 (third-party, captioned to this shop, shot at the shop). All three are the same shop.",
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 101810,
+   "w": 820,
+   "h": 615,
+   "sha256": "ca3350d4ce5187dc",
+   "alt": "Once Loved Consignment Store storefront at 14 South Broadway in downtown Wells, banner over the door"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 104322,
+   "w": 820,
+   "h": 615,
+   "sha256": "7e87a4440a1574db",
+   "alt": "Owner Amanda at the front door of Once Loved Consignment Store on South Broadway"
+  },
+  {
+   "file": "press-interior.jpg",
+   "bytes": 80141,
+   "w": 820,
+   "h": 533,
+   "sha256": "2ba6166a1ad22292",
+   "alt": "Inside Once Loved Consignment Store \u2014 racks of clothing, shelves of housewares, glassware and vintage goods"
+  }
+ ],
+ "count": 3
+}
