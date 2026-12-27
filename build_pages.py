@@ -585,8 +585,10 @@ button.btn { cursor: pointer; font: inherit; }
   background: #fffdf6; border: 1px solid rgba(110,47,58,.18); border-top: 4px solid var(--gold);
   border-radius: 12px; padding: 20px 20px 16px; box-shadow: 0 2px 10px rgba(44,35,29,.06);
 }
+.card { display: flex; flex-direction: column; }
 .card h2 { margin-top: 0; font-size: 21px; }
 .card p { margin: 0 0 10px; font-size: 15px; }
+.card p:last-child { margin-top: auto; }
 .twocol { display: grid; grid-template-columns: 1.5fr 1fr; gap: 30px; align-items: start; }
 .sidebox {
   background: var(--paper2); border: 1px solid rgba(179,135,60,.4); border-radius: 12px;
